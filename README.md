@@ -1,229 +1,116 @@
-<!-- Hero / Header -->
-<!-- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:667eea,50:764ba2,100:f093fb&height=280&section=header&text=Minjamin%20Ahmmed%20Sheefat&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20JavaScript%20Web%20App%20Developer&descAlignY=60&descSize=20&stroke=ffffff&strokeWidth=1" width="100%"/>
-</div> -->
-
-<!-- Cover Banner -->
 <p align="center">
-  <img src="https://i.ibb.co.com/2Yqsj8jW/cover.png" alt="Banner" />
-</p>
-
-<!-- Animated Typing -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Full-Stack+JavaScript+Web+App+Developer;React+%26+Next.js+Frontend+Specialist;Node.js+%26+Express.js+API+Developer;Building+Clean%2C+Scalable+%26+User-Friendly+Apps" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Profile Views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=minjamin-ahmmed&color=brightgreen&style=flat-square" alt="Profile Views" />
-</p>
-
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- About Section -->
-<h2>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26">
-  <span> Hey there, I'm Minjamin Ahmmed Sheefat</span>
-</h2>
-
-<p align="left">
-
-⚡ <strong>Full-Stack JavaScript Developer | React & Node.js Specialist</strong>  
-I'm a passionate developer who loves building <strong>clean</strong>, <strong>scalable</strong>, and <strong>user-friendly</strong> web applications using modern JavaScript technologies.
-
-- 🔭 <strong>1+ year</strong> of experience building production-ready apps  
-- 🚀 Focused on <strong>smooth UX</strong>, <strong>performance optimization</strong>, and <strong>maintainable code</strong>  
-- 🧠 Currently deep diving into <strong>TypeScript</strong> & <strong>System Design</strong>  
-- 🧩 Comfortable across the stack: <strong>React, Next.js, Node.js, Express.js, MongoDB</strong>  
-- 🤝 Always open to <strong>collaborations</strong> and building cool stuff with awesome people!
-
-<blockquote>
-💬 <em>“Code is like art — it should be beautiful, functional, and timeless.”</em>
-</blockquote>
-
-</p>
-
-### 🎯 Quick Dev Snapshot
-javascript
-const minjamin = {
-name: "Minjamin Ahmmed Sheefat",
-role: "Full-Stack JavaScript Web App Developer",
-location: "Bangladesh 🇧🇩",
-experience: "1+ year building production apps",
-mainStack: ["React", "Next.js", "Node.js", "Express.js", "MongoDB"],
-learning: ["TypeScript", "System Design"],
-interests: ["Clean architecture", "Performance", "DX & UX"],
-motto: "Stay curious. Keep shipping. Keep improving."
-};
-
-
-<br/>
-
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Skills Section -->
-<h2>
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="26">
-  <span> Languages & Tools</span>
-</h2>
-
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript"/></a>
-  <a href="https://reactjs.org/"><img src="https://skillicons.dev/icons?i=react" alt="React" title="React"/></a>
-  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js"/></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js"/></a>
-  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" alt="Express.js" title="Express.js"/></a>
-  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS"/></a>
-  <a href="https://vitejs.dev/"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite"/></a>
-  <a href="https://redux.js.org/"><img src="https://skillicons.dev/icons?i=redux" alt="Redux" title="Redux"/></a>
-  <a href="https://www.prisma.io/"><img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" title="Prisma"/></a>
-  <a href="https://socket.io/"><img src="https://skillicons.dev/icons?i=socketio" alt="Socket.IO" title="Socket.IO"/></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git"/></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub"/></a>
-  <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman"/></a>
-</p>
-
-<br/>
-
-<!-- Mini Services / What I Do -->
-<h3>💼 What I Love Building</h3>
-
-- ⚙️ <strong>Backend APIs</strong> with Node.js, Express.js, MongoDB & Prisma  
-- 🖥️ <strong>Frontends</strong> with React & Next.js, powered by TailwindCSS  
-- 🔁 <strong>State management</strong> with Redux for predictable, scalable apps  
-- 📡 <strong>Real-time apps</strong> using Socket.IO  
-- 🧪 <strong>Production-ready flows</strong>: auth, dashboards, CRUD, and more  
-
-<br/>
-
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- NOW SECTION -->
-<h2>📌 What I'm Doing Now</h2>
-
-<ul>
-  <li>🧠 Deep-diving into <strong>TypeScript</strong> and scalable <strong>System Design</strong> patterns.</li>
-  <li>🧪 Experimenting with <strong>Next.js</strong> full-stack apps and modern UI libraries.</li>
-  <li>📚 Improving my understanding of <strong>database design</strong> & <strong>API best practices</strong>.</li>
-  <li>🚀 Building side projects that solve real problems and sharpen my skills.</li>
-</ul>
-
-<br/>
-
-<!-- Projects Highlight (Linking to Portfolio) -->
-<h2>🚀 Featured Work</h2>
-
-<p>
-I’ve built real-world projects like a <strong>Link Shortener</strong>, <strong>E-Commerce APIs</strong>, and sleek <strong>React-powered websites</strong>.  
-Explore more of my work on my portfolio:
+  <img src="https://kroki.io/vega/svg/eNrdWF1v3DYW_SvE7KtliN-k35JJjBbY7EOzRbtY9EGwZXsadcaambSJA__3nnMpTWSP7Cza7SJYAx6RlxR577nf-rT4bXW5v1mc6bquTxY37er6Zr84s5zcNpeXq_X14gzjX5rtu93i7N-fFvuPt-3ibLFtL_aLk0W7vthcYv4Jo3275eADf35tuvcg16f-_mTx8YgyXHqg5pzvP99-IBshX2y263b7XXO5er-bLGqHtatV101oi7_VprZ1WGBpt99u3rUPFnUw1p4v7vF3cpDktgErs5LIyuT9Nzqo7Ja6VskpbVQMytQq1stYK59AMcoHpTFzYWkwM9gQEjdZ7ZTRSxtB9MqB4rkrqKiXHsfGhFeNyjgh42ztKcEUSZsfI6lNmpPy0-J6C6ggBDjuVuu22UK6D1rU-LE8Phi8jpmR2W6_uS263Vxd7dq9EC823Wb7ANDJ8qnzkx3GB_v65YMderKc7dKfv1rc_3R_YPeHR-o3p-awtmxup5hvN-_Xl39CY0DT-6VxUAGUkfCgMgL-lzZg6JSroQyjnDUq5K8Z9imo-pV7_So9C6o-tX8VqDBfU6eurmLqtFZ1ZyJQxm-FXzhG3cEtUleVYeXrrjLQAx5eyZgkusDdG6Ot0k5jlzYdxqRrU-jlDp9Guk-gp5FuUl9XttJVwNNVpoo9JhZD32OGeWX6Cm_iUg2K0pVTlgODAfZo5fCfO2y0OAJ-WmnX2wpOXuU-YJN2leuDAkcQuPcKLq9Cb5VVTsUe7ystT4igPBi0Fgw6M2G8YKExkoGDxLbWylhXJAZ7OBdogVcDZsE1FoIdRQ655yIkgAiODONWnPEEatZHhJm6hwxYAjx95QWJQEgIUiZYgCL1wEoRK4tnqii4wRNiAhS8aoAABgCSWiNAQV4HwnY42uES3MeBwZ5AheMg3IeDwHAg3_jpEyEk-HBBlVUSyOBukM1SeELHtwWkStvOlFMjLlIUBwyArAAvnVbn3DsBTQvXXi412ONEqmISovnOUfcIynJSL6ILy1wNo11YUsrA0i6wmxKDRaDdyy928AmB7t64ONqg9YILASnAJOJysDkrpuZ64Q3G03Ev36A45N0DqNg78kxEwSO4BJKwicC7xKgybqzt80blbHqWJdgYDFx4422ZnLi-LsDWx5xEMkIQsAFGnyC8Ixz1wJCHEc8ZIOlzbuujnndbTbc1o9sCpYo2CLDm3NY-cNs0uK0d3TZN3XaQwPTkOzxyW-hisL3Rbb2t5xA2B4QDMzg2GC9RLzPquRLlrAQ1mH3dDUMUBXjDoCbIA0ZOHzCK1jzAgpY4E8LsUQijZftioV_EgiHM_8EQFrKZxPcBAj1Ym413b9IBrKcdYHCuwQE0OTtyAEaNCKE9RYPgfX7C_mOYakcfaydm_2fs_4iRMNo_bA-spJ542c_2n5Hx_qcIJB-fRyAdlPaHI8ADRuIUgZkIkFFLSarJTDUMwbBW5ieKhUsjGaBdZyUDh7iL0ILFSLPk5YOstE-PtKANUE5EeXSqWjjUEiccD_WcwO4T7zT0AKfEyiEyTqC5g18pzp2kCAaTkiICwxEPYW6iI4JfkFEKegjDrJIMLswdSkXKCBF1zVxOGeU-ehJBq_ITIoKickl8ZAnbh8TnoE0H0RjzgSUkZOrLlQzwGytZg1FAUM8Ej6txRE5SHGQRgnqLvZFkC55KPiZzCJAVlz5HT2b_XLKc6LUXBKg8XOtFi6JOP4SCxMyqa58HC4KzV6V0s3GM4hFRXGsW0Qel05KLoWkWBohaVBBrF1YzEDRSqkB5rRhSSdkMWWEoOKyEPs2oNzxNX6aSBUQ2FCCGIbI4lURE0L24GbZ4LmmhsbiJ1AWivtRMKHMC5cYhoy5MLwrQsGgBAJYAa5MUcwCS-SiUGIz8VOmx1BkKiFBSOksOL2nESJVARG3PQAqQOlG7KRMhRsy5laAXX2JtJ-xJbPcsm3gB_ZE3eCoaoR64G52-7pShdUzP5wxtonkmYLgyKd7kZgKGHwNG-EsChhYnHX3tiwFDG7SMMxHD2vh_JKTVcVbIdCjy6HFSq4lVwtakAAdL0s148XJ6OzIdiy0cEUvqQpmEUXEsX8pv8Sf2PLR4i4JRB2kHUFWNL2HBWVsQjpRWSx8y1-KYZ1oc93SLYxnJ6P957HBSCaTTDmcS6Oc6nCTZsnQ4xU0OHY456nDyowYHAnrpcLykr4cdjhk6HPN0h-PZ3KnjzteUxsbMdTiYk93PHY72pf0eDtblCjE6c9RSJsGbNoIL9aHqZ66RkD9ppFhLlcRMo6ewCAoHNY81cn23mPu0d67P_bl8odldNF3749FXRSH_6xH5wUeOffvhP_hq6dPjbz6-BkVenjD0dnO1_63Ztur1-nq1btutavbqxfJb9ffVL6t9ezkrxPg1DEub9f7t6m76EcnYgf7D4y-hoSYHTbe6Xk-P69qr_XjWA9ba602rvv_25Ju2-7Xdry6akxfbVdOd7Jr1rtq129XV4r-CjLFpBpnv2uZif6L-AfLpzzvVrC_VP3HN24vt6nb_Bd3OwKLTU7C4rxWW4GZgeXXTvGtO1Mtmfd01l-3uZhaK9CLnl_XXAsVP978DCfDsYQ==" width="100%" alt="Minjamin Ahmmed Sheefat, Software Engineer at ACI Limited. React, Next.js and TypeScript. Dhaka, Bangladesh.">
 </p>
 
 <p align="center">
-  <a href="https://minjamin-ahmmed.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-667eea?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://minjamin-ahmmed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/minjamin-ahmmed-sheefat/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://minjamin-ahmmed.vercel.app/contact"><img src="https://img.shields.io/badge/Contact-0B1220?style=for-the-badge" alt="Contact"></a>
 </p>
 
-<br/>
+## About
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I'm a software engineer at **ACI Limited** in Dhaka, building enterprise web applications for several business units. I mostly work **full stack**, with **React, Next.js and TypeScript** on the frontend and **Python, Django and PostgreSQL** on the backend, and I also contribute to **cloud and DevOps** work.
 
-<!-- GitHub Stats -->
-<h2>📊 GitHub Stats & Activity</h2>
-
-<h3>📝 Profile Summary</h3>
-<div align="center">
-  <img
-    width="845"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=minjamin-ahmmed&theme=github_dark"
-    alt="Profile Details"
-  />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=minjamin-ahmmed&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minjamin-ahmmed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=minjamin-ahmmed&theme=tokyonight&hide_border=true" alt="Streak Stats"/>
-</div>
-
-<br/>
-
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- HIRE ME / COLLAB SECTION -->
-<h2>🤝 Hire Me / Let's Collaborate</h2>
-
-<p>
-I'm open to:
-</p>
-
-<ul>
-  <li>💼 <strong>Freelance / contract</strong> opportunities</li>
-  <li>🛠️ <strong>Full-stack JavaScript</strong> roles (React, Next.js, Node.js, Express.js)</li>
-  <li>🧩 <strong>Collaborations</strong> on interesting open-source or product ideas</li>
-</ul>
+## Experience
 
 <p align="center">
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/✉️%20Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/minjamin-ahmmed-sheefat/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <img src="https://kroki.io/mermaid/svg/eNrVWNtu20YQfe9XLNIHJgAl7YW73KUvqKMkTdDUDeLGKPpGUyuJME0KJC1ZLQr0N_p7_ZLOkqItkdTFamQ4L1pqSc6cs7NzZpbDKJkFYz_N0cfP35398Gc29ifaQ7m-y20U-Vc68tCL42w6QrNwkI9PLIIxttBYh6NxfmI5DP7c3URxdmKN83zi9Xqz2aw7Y90kHfUoPNuDdy00DfXsdXJ3YmGEkTGBzJunxwM9zE6PgyicfPLzMQoHJ1YA06kO8g0OUzBEhNU7Pe5Vr54eR2Gs_fTH1B-EOs4LUz5gI-DTQvNyuKPlPxgIuMnyZIKS4TDTeTGf5fNIn1hmuhMkUZJ66ejqJXNtpWzK-Kuj4k4y8YMwn3u4ywyEFSPk0UYKFqvYW7lcHZiLy5-QzPVXIaOETQS3KccNNvIRbNab2ZVO1EaHlHTw7rHBNpc2YbIGgzSo4K5YZ4QrsIBt6oitVtYuCHFcmygXVoS1GWmsiLnwo5UVGVsoMNne5XAxX1yk5bjreqyHYfh_BTZlfFfRt7IZVWxUxYYt2Iid2VBlu9KmRDS4ELk7mbVWWqn0SnkdIaOSnYlv5PQ2jV5-H7yqRLYKUhWjhegqpZY0l6p7za1wDcMoKhHZzC7QpMm1LmdgituCVZOdwqZHjuCdXKdenMT6yOC9B1C6t7YoPl51XhAZ3XsurNY9GMoIAvgzF4gx3CfCRYwSRF2JGHEQkwox7PQdgmGkpijBCMWJwzPK7XMsEIVnuMAwYiQIR1TIS-bK91z8bqEmIn9HRMJlCCSn7xqTjCEXIBIlkKskIi4tXMAzrT6udvSxsNWXjouI4yCpOCKEIQXXqnQBj7S6uN7RhQMLBmaUwDUrxaNLuwJEyeG2xFt3hWk9zK6QstgWDubNTUcot4lDQLdFDWcS550s_EN7hE_uyr-zYiN5DsZHxnbHj4MxpNNNOBhEizeG_k0Yzb0LPUo0-vLBfq-jqc7DwLfPUsgoO_PjrJPpNBxapxRTfNwzlh6wUuw8W7CkDpY55NmCpXWwjvt8twGrgwV5eLZgnTpYl9NnC5bXwUqpni1YUYE9ULXpC-bA6CDBYeQSbSkda-R-mz4v9_TLAu2sKPTiXtV3dMtj2DfLvKh1UY0y6_I2zqbtDfyJlya38eCbZl10aZAwFCoyddQe9KvJgZ-N_TT15x5wkK5cni-bWU8xeeTH4Y2fh0nsmRuIZ6g8Q6AwHoZxmOvlws9FkerUwS3dZhN1I9VVLdVFLdWz3E_zx2f66-5F0AXAqJ_cTG5hddBFAG12oJEfD9DbeASM4Ml4VNeuio9w9pMusUW69uTzJQ6nOs0gi-HYgc6y0EefIKmHYWAj0-OgPEHLdWNltxN5SU1l3rjFVs-ia5u-uqRwvpJcJouoEpFEMuqUP51Gz9p-Eqkd_ZYQ0A0drclOqQ7t777BoeXxhzHZsj2aBp-ssl2GsLX7Y7CiIzh-_vv3Pxk6m_npwEb5DO419kUhU0xeEn7QjXHfbPGyJSDufjpByRad0CBzj161dym8AW-iN3qqo2Si00aTWOFWB9KDvXCfv_3tp89n735FH8Mb0GMI8hsdFPlvdOAXOKgvt2WrJ0yBLwV9ipC7sjxmuWK_iItDRPwiGeaQFvq-BDQa7QVqgvF-GX6QgJ_1PzzE-jyZFvE1sY6TWcUgCNMg0sW3L1PEgkKmcPHpS_xfQaw1GSbMS-6Kk1RQVE35JP5ctvDHn4Qf5E3pD_q3wp9s8ddoybc0blt8QltY-lSlSyraPvyMN3_42WDPhGyjBqxfLdLecj50l9BNqy4Xbe2l06VOvcEUrQ3mBuxuW7jXKsqaUl4YBZtGDPdpXLfJ076V_Pwho3sj8zm4EaTi63E2HZ2--Os_oUbQvg==" width="100%" alt="Career curve: B.Sc. in Computer Science and Engineering at University of Asia Pacific, June 2020 to June 2024, with the Vice Chancellor's Award twice. Frontend Developer at NEXKRAFT Limited, December 2024 to October 2025. Software Engineer at ACI Limited, November 2025 to now.">
 </p>
 
-<br/>
+**Software Engineer, ACI Limited**
 
-<!-- Connect Section -->
-<h2>🌍 Connect With Me</h2>
+- Develop and maintain enterprise web applications for multiple business units
+- Build frontends with React, Next.js, Redux and Tailwind CSS
+- Work with stakeholders to turn business requirements into technical solutions
+
+**Frontend Developer, NEXKRAFT Limited**
+
+- Built responsive web applications with React, Next.js, Vue and Tailwind CSS
+- Delivered CMS and business management systems for local and international clients
+- Created reusable UI components and connected REST APIs to live products
+
+## Tech stack
+
+<table align="center">
+  <tr><th colspan="6" align="left">Frontend</th></tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="48" height="48" alt="React"><br><sub><b>React</b></sub></td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js"></picture><br><sub><b>Next.js</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue"><br><sub><b>Vue</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nuxtjs/nuxtjs-original.svg" width="48" height="48" alt="Nuxt"><br><sub><b>Nuxt</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5"><br><sub><b>HTML5</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"><br><sub><b>CSS3</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS"><br><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"><br><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redux/redux-original.svg" width="48" height="48" alt="Redux"><br><sub><b>Redux</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite"><br><sub><b>Vite</b></sub></td>
+  </tr>
+  <tr><th colspan="6" align="left">Backend</th></tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="48" height="48" alt="Express"></picture><br><sub><b>Express</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="48" height="48" alt="Python"><br><sub><b>Python</b></sub></td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/django/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" width="48" height="48" alt="Django"></picture><br><sub><b>Django</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" width="48" height="48" alt="Laravel"><br><sub><b>Laravel</b></sub></td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/socketdotio/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/socketio/socketio-original.svg" width="48" height="48" alt="Socket.IO"></picture><br><sub><b>Socket.IO</b></sub></td>
+  </tr>
+  <tr><th colspan="6" align="left">Database and tools</th></tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB"><br><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/prisma/prisma-original.svg" width="48" height="48" alt="Prisma"></picture><br><sub><b>Prisma</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="48" height="48" alt="Git"><br><sub><b>Git</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="48" height="48" alt="Postman"><br><sub><b>Postman</b></sub></td>
+  </tr>
+</table>
+
+## What I build
+
+I build both sides of a business system: the website customers use, and the admin panel staff run it from. One API and one database keep the two in sync. Here is one order moving through it:
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/minjamin-ahmmed-sheefat/" target="_blank">
-    <img alt="LinkedIn" width="35px" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />
-  </a>&nbsp;&nbsp;
-  <a href="https://x.com/sheefat_58" target="_blank">
-    <img alt="X (Twitter)" width="35px" src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.facebook.com/minjamin.ahmmed/" target="_blank">
-    <img alt="Facebook" width="35px" src="https://img.icons8.com/fluent/48/000000/facebook-new.png" />
-  </a>
+  <img src="https://kroki.io/mermaid/svg/eNrNW1lv2zYcf9-nILoHt4AS85boHFjWAUuBrGubLe-KTNtqFMmQlDjesO8-kjos62gc12r0EFCirP_5-x8klVkQrbyFG6fg6stPF7_8myzcpZyAVD6lFgjcWxlMwJvT5HEOVv40XZyNEIRwBBbSny_SsxGj6ubpPgiTs9EiTZeT8Xi1Wh2vyHEUz8dY_Xas3h2BR1-ufo2ezkYQQKBJAP3m-elUzpLzUy_wl5_cdAH86dnIU9Ox9NJvMIwVIcRH4_PTcfGqesed-m7wux5kmBpSirGneR7b6mKtL6h6WY9cMUnSaAmi2SyRiq6imqTrQJ6N9PSRFwVRPInnt2-xsGzHwoi_OzFPoqXr-el6Ao-xFmCLCHoxEaPDtuTnp4EfSjfe0uROWRkZKdfZ8ISzO6y5fq8uaHdNELcothCGbSTG25K3arJs0wS9VBMCLU4txOB3aEIszC2Od1JknAF1DjTejpauBuZDHLz92XtXwNUAjSlF8jGHrxCigl4iSvQWYs38IMi8YxHLeCaO7mQ2o6aYxUkxeWRoTtCJeieV8SSMQnmi5S0FyNiPnokduM3cKDIvORuqXRyo4IYH3TChnG54EFHEJ91mYihVdGPCQsqLmPK6dsdki3v-sPDPMWPF1NRV2SqO3fWEA5MNdNbSQjLkGCFt3LQyoraFhG1hRmoaR2F6lPj_yAmyl0_Z7cpoNeEQnmjaR27oLRR8klQlzOwXM_feD9aTazmPJPj7g3Upg0eZ-p5rXcQqqK3EDZOjRMb-bHT-PogepqdjTWkjq6C4W1bMLESRhTjvlJXVZKU1WWU4fbmkU7kMorWcAjecgkWUpLKUuwQCrOOA0ArWkINzHMCmXo7SyiJwC-vEVrGoEovTgANrgFHHH1C55A8Kgc0XhvE3wdZJvEG6hFAGc05b4lR5BFOm_sQPR9CDylX3MgYreZv4qayDiWh5O8TeBfi0DzB9VASOvyYW-CJdL63jKDe02OBIOBsYcZ6hiLdkrOVuGStngLRNcg4cVzhkDEjTYCo7UccSeDc2iKOeFSk49K0J5n27pODQtyaF63UuatEEO62atFendk5F4CGYVX4M0X4Jgz6TMO796TSQLw--T4HrSRDFUxnXIw8VXnA2XkC6vJf2oZ32UfmbQsuhu1kH52mp1TqHyEv7Wuc6ddOHZAK8KJz58X1nlcPUeeUyhx3aZ53Dbe3HKxa6i-m9H4KlG8qgq8bhfbu7XoqcqW0W-Gu9lNde7C_LOlc6ESGsvXhDyeG8WEt0BG4SXRWl9mHzKSHwhWx2Tad1Rsz5Ifo4vFc2CBfusUs-9k58bGQJrrKIs2tdzdY9WGwUErSXgkdQVvDMeIiCd6iU_lGuOspd4QWGNl5wevQCqayNdvRCvq3B4QudwMSwnPC-q56WThCbHRKH9-mESnOzuxN2CO66Dygkw_LBbzLwH2Xc9AHDWVODKmkco2rfh_LGD-GWHv9uq5_RPuFKQQYbDQ3vtBnHTt7_871shnFP3fLFpw_1dqOUVbR0eEgoWZFQ6tO9N2j29u9XN5xHFvgYTaVaXje8TPLODm5qqOn0y5267u5ex5nq77sDQP-yuiPX5lxM4H4B0ZfBrv15eKS6Sr2nFUeB7DYZg69ksn278L5M9qcupImx2G0U3fnhvNtoAr-O0QiiA8NZGnl3xmbL2Pc2MCtXAg5xABL4Bjv4vb4mkAJBcTmq-RukzbnTivJFGVgGgb9MpDkWc3RG80xqyxexTI_rjtMJYjFYHPzsx3zLABhnymOaK12MGGfPWf7czueLkeF9l08tS-wCTMYWGkwaVH2sg_fev4mSdB7L689X9cJUiszgficHfTUeig3QBzNSpVnpqV68EQDEgUAh6ZIS_Jkycw3MSJwbZOdzQs1xHSjw0pznfNvn0GIqOEjd59_YVDm8EC2bD7kYuAa9_KE-ZfTc5SSOHsJp81RLKFmqs9mRpup-4Ikb-vdu6kfhRD8APAHZiSXwVeMd-qncUtUmHGBiXzo6Vx_ajrsTH6x9NBQIESUU1LWBAsHohiAnm4MZFNTYHx4PK8Rg7a1WICrfM6Uq_Ez1thhlwIzYvsGImDkkGCCC6vGSOPjw9j68EMO1N1SkHHKlIKNT2ZW5F_Yz6rSUvT3U0ZNfIz_MZrfbAGyrzAGvnCyDXJl7Sl9bLG0dLDJrqUAz1jJbd68rFhFIOdG5UjjUeLzS9xjiVxLL82MvyPpIyoo-UjXo-vMqRFpa1-4mqqMlM2RNMwo7u9HG2qG7u7cP1N2gopupWMDWqcEza177gBYwZM3pEx6SBXCLBSjOMUDMF04Hw0C-VUUoHZIFSJsF9F6WwQA9aBTwyp7EcCxAGz091d0zvxT8udOtnT9qqxiXkcy2VNAD2lZTNUTFIBNMmQbsXEw4zG-RzGlL0iE1Qz1917an1FEI0oWsfz9VgRp2RB9YM2SHBzbcOF1HZJBou_j0AXgL6d0lxn9bJ3x12YeGOb0VmLiPMgF-2oI4hlkv2Q2zISKO1L3GqBgk4q5TdzYrvgyqeK4u99DQ5mcZzm1-QVPtWPW3hIfHnJ1_ojgwzNFGcXLYsGtqIreyRV3uwWW4pPkJ3Xiu_1-i0Qmaf69IHufnb_77Hxcv7_U=" width="100%" alt="How one order moves through the systems I build. 1: the customer orders on the website, built with Next.js and React. 2: the API, built with Django or Node.js and hosted in the cloud, checks the order and saves it in PostgreSQL. 3: staff confirm it in the admin panel, built with React and TypeScript. 4: the customer sees it as confirmed.">
 </p>
 
-<br/>
+## Industries I've built for
 
-<!-- Quote -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+  <img src="https://kroki.io/mermaid/svg/eNrVWUtv4zYQvvdXEO3BG0C2-RbpPNDUh3WBBC362MPeGJm21MiSQSlx3KL_vUPKduJXNpsYGxeIoSFFDr8ZfjMcKqO8nCWpcTW6-u27yx__qVIztT1U24c6Qrm5sXkPfX9W3Y_RLBvW6XmLYIxbKLXZOK3PW5zyFnqY5EV13krretrrdmezWWfGOqUbdymM7cLcFrrP7Oyn8uG8hRFGXgXyMy_OhnZUXZwleTb91dQpyobnrQS6nU3qZxZ0oIjwVvfirLucenGWZ4U17qMzw8wWdVB1C9gIrNlC8-bxQGEitMLj4qyqyykqR6PK1uF1Vc9ze97y3e2kzEvXc-ObDwRHREWcnpyGF-XUJFk97xG__poGsk8Di0REyK753XXUO62Y7rICf60VQkeE4Yhy-Xo7qI6EiojALzLFCyZfMyVtocSToCNAmC8E1zxfagiAiFVEyaYduMPUV5myW0swZR06dDQ8HSNPt_bUeF7eufzDD8nJkq1Ls5ZWLdjLlX4kL9F6Rd4lrlGW572g69ZDceWtbTiDI0GBNXjZ2w4ae6RDT2FObV2vKAt76vH6aPUAqAzrK7WuPdjLCey9gJ9eLRPmj8qiblfZ37ZH6fShac4C3p7E-NSrbpsiScFvVQ15ohkxMpMsn_d-t-PSoj9_jgY2v7d1lpjo0oHnosoUVbuyLhu1Ln4pPDPQFLLMxCTzs67XuQWakB2oCQe6SRYRjfehJnIDNT8M6v4d8GJiXYVGWTFEEzvMEjCj2gefk6OCbwBz6YbWoTq1E1SGPVhiXxJWkHenrGCN_8RxcbZvHHIQ-ibf3O8lYHVcdL3KqjorxhXyG39Tlre-EcGWwqlq9tlAyHGRdmiq9KY0bohGZSAumqVlbtEot7beJO-SupQ-JS8jT8hLMfsW-ZZxelTkHViT12linN2TrFhMj2rfoYDz52yFkrIomtKvTvdh1-KosE_TeZWVwFVnphCD1SZNGT8CojJ5nEz9w5l7m4ecNXXl1Lp6qzxYQT8yzn68s7DbqIKSN0lRvki_0V74R0ZbmDYaoYkpzNgufZ_ZLfZKdQTsjfFxsvdy7LLkLq_vthPtCvKRsbZv6hoOVOe1-Nr21trpXuxHRlnIsZkD0kF5APSE4nbF1iRzCVjlr5ZMLa6WxH81gKulhg3YJmW6AX6DeWNUg4sqqEIm560g5qa2H2A3EcH8BLmy9u02U0_vf-1FrLdpvAoUwuhjoIjFtwv_ftOxOnxk4GvBQngMjo4jKthGuNAd4eKvpQgu2dcYAYIB05c0RvAXPrkgpkEe4M-7vDE9xKptDusSNmj7LLC2Rhj7ogXYmvrFK39zScy058q7Yvi0868yK9Z7l7f4jgzX-PEaNTjHC2pwGahByQbQffuw_u3kpQ7hVCNYasAF-YJD9ut_rT88kCemK7E0Hatgur-9HCoqYuKjQp2gKjG5_dDhzAfFyg1EIs37BCPFEYyMJaIYxbgfYyQU9FAkJCLQ4rJPoUVhgFR-ECMcUdL3UUcF4tAj_CiJYtIXoDZWMJUiDRo06CaiD4kdNEpog2bmn9Dm9AvuZ3GkdUSZ2PC-eIv3_0f27zhC3-qBRa-_0BnnzLwHQGSMn_Y3n-h6scSnpsgmcAUoi55_gUSFmm-JKCtGWZHVdt2hYKwQfQr5BkykCh7eVxJ-fSZB5AhOHCQo4owiqT9_yXwWcRppumE7P-Tuy7DR8Ed4AEg4G8T0msAWEi4GnMhrQXmQYc_eg69PsgWhyzOUN2eo_1zwyowutrLIcwsR-tpMyZ9bh8f42xi0tdAhDfLH2YpXsY90xQda0dfRm3QOk958utJ4oOUVnAFQYtArAkRmBJ7c5y3ohzTHML4iPqvBUKr56yDTI4b8XNF0uCxK4ACgO9MonA6baZQ_n0bhZgo2409g_4Bj-gnka3g2fQL6OA59zJ9YwDSmaSNrGWTuTycJ5Q1Vjazwo6x5kBdrDCTj71ICPdZiIgDvCwgbCk4UPg0TGg5KquQbNpcebHMlUjs2FjLJV56PjU2qL6DgoKHKAJslb55CXhI4c9TiViDhZIK-fnjCGAk-CXMaHZ93FMhr_zl7iYueS5iwTpMwAURImHLXinuv-PsVa7xS3FS8JH7TzWd_mQ_XZaAW7UMh412JFPHupkj5WFW8r3TT1izELtKxjw-6w04ZETBUnBwoLrZQ-kiE1RsZB_mVifggMRmHPMwhyQAkyVeygiS0kiFOV3KsVrImj3O1WM19jzheHs3j7aXDq-p-fPH9v_8BMVyhnA==" width="100%" alt="Online pharmacy: customers find medicines and order them online. Car rental: listings and bookings, with a dashboard for the whole fleet. Healthcare: patients connect with physiotherapists. Travel and property: guests search listings, staff manage properties. Agriculture: cattle ranchers keep their herd records.">
 </p>
 
-<!-- Final Note -->
-<h2>🚀 Final Note</h2>
+## Education and awards
 
-<p>
-Thanks for stopping by!  
-Stay curious, keep experimenting, and let’s keep pushing boundaries in tech.
+| Area | Details |
+| :-- | :-- |
+| **Degree** | B.Sc. in Computer Science and Engineering, University of Asia Pacific. CGPA 3.65 out of 4.00 |
+| **Award** | Vice Chancellor's Award, Fall 2022 and Spring 2023, given to the top 5% of students |
+| **Courses** | The Ultimate React Course, and Node.js, Express and MongoDB Bootcamp, both by Jonas Schmedtmann |
+| **Languages** | Bangla (native), English (advanced) |
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNq9WMFy2zYQvecrMOkB9gwlYQEQIiVR0_bkQzrJJOPcaQkS2dKkSkKSk07_vQBlW7BIsLRi5aIByMXuvrePAFarrNgvkrhU6MPnd7_9-k-VxBs5QUo-KA9l8Z3MJuj9rNqt0T5dqiTCoQgwSmS6TlSEwUwe7rO8inCi1GYyGu33--GeDYtyPaKEkJFeitEulfvfi4cIE0SQ9oDMwvlsKVfVfLaJlZJljtJlhDf4KQ4IO4yOEmFBMPoWYapjPq65zVOlQ28rWX7ZxAv5Mb-tJK5dJki7-0PHS0DsQNyQ7xhV6lsmI7xKs2xSru-uqMc8cT2tVFn8JSd5kcupfqcd12M8ms9KuVAmND1EPmZHrez0uDQ2Q78ZAogHwmO0M8roEc58tsjSzSeTvCFjYSMRBNEgCXiwA6DJQA-OgByup3UWz0GefOvhgfganLOsBpIh_vWk9cq59rcts6tfNp3O1kiVcV6tivI-wvUwi5W80hqiwTWqFnEmr0BcG7_GxyBLc7mIN5qUv7dxKTEygSJcu3shDBj6yZDA_YDoXwT1mAzDEA2o9Zw2bJr2vNPmvLXcYdPMBzptbD-ih39XzvQsvP35pI48u_0fsMMr87f9uzTAetTL9tmsXXOt34Mr9gNa6rOWOfLxz-K_f27CoQEXhy5ctLeuLvdt_vjaZv688bweW-bEUjx9I2WwHtXq8yWwN1IwPYXbLWDRbu7SyM9EwnvkAz32dfYzzqjTi0R9zDOPCw-APJ3Og_qmMBmOffcdw753vTheeYNWOMrbxVI3Y81KOYTgn5qw3hxZ5rYJPQ10eMzO-vJpj1P28Jz34KO_alwnKOu0J50nLnXcSPj_s0y6SuhCUheiKRbo3F6ZU_KhNw48CuIsyfNnyfvHrPyjysURWuDYmk6JeDQJj5y3pe2HHjDiUX5e3sBbr8K2MByfgU0tt3Qn2vdvaN_i4XnYBg5C0BUJPerz16AbrU3nYF397fbgzyLNI1wW23xptwSDkCAmbkJCvvr0RgRfRVBPAm4mQEg9A91LmimjZnoDxA-avcfdVqnnp8tYN9VlGesGUjAikPnByHRjAxNbt6-mC1pcn8J_2Rw9ogbRDnpqBStWq0qqiaBMTOM8vY9VWuQT8wZxv0Imy7hEab5Kdfv8UgxvyMGB3xYSxgQJEKKt2qE-cYSvi3166gC5LGxGLw47RILSceu-Q7n-emmLxoFfFjYdX1rxTKNmrBW1_T_CE164MN7g0nh9gxdeV2X_EqAPO6D9Z0vts35V7dbz9__-B58yW9U=" width="100%" alt="Animated snake moving across my GitHub contribution graph from the last year">
 </p>
 
-<blockquote>
-<em>“The best way to predict the future is to <strong>build it</strong>.” 💻✨</em>
-</blockquote>
+<p align="center">
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=minjamin-ahmmed&border=16233F&border_radius=14&background=020306&ring=2563EB&fire=60A5FA&currStreakLabel=93C5FD&currStreakNum=F1F5F9&sideNums=F1F5F9&sideLabels=8A99B0&dates=8A99B0&stroke=16233F" alt="Total contributions, current streak and longest streak">
+</p>
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%"/>
+## Contact
+
+I'm open to full-time roles, contracts and collaborations. If you have something in mind, send me a message and tell me what you're building. I usually reply within 24 hours.
+
+<p align="center">
+  <a href="https://minjamin-ahmmed.vercel.app/contact"><img src="https://kroki.io/vega/svg/eNrNWMlu3EYQ_ZXG5DoMunpjUzfnYDgHHQwjO3IYWLQ8CCOb0sSxZfjfU0s32dwGkh3EkWGR6iZZ23uvivy4-_t4dXq9uwCt9X73uj1evz7tLmLc794erq6ON9e7C1z_83D7x93u4rePu9OHt-3uAjfxpv2uvXn55gr__ohnp_aWTngHj-8O3V905aVW4J5rRQelnzUxPCdb9DcdwP0Y4zP96-7Tfvfq2HXlrd9oo60Ou0_4sx9Mn9r3p3XT74ubfcAHfigXLC7wvaVz7d3d4bpdNR6fNM13mrfe3JxeHO_bYhuatP5Tytiw47TGrUN3vL4pH9e1r075WeX6i_b6Tat--H7_rO3etafjy8P-ye3x0O3vDjd31V17e3w1i_8RqXdNg1mOna4g9rqylal8XwEeXGX6yihcU4ArCteUoROD_11Hl9INim6gPVu53uKWr6D3WLuobI-ryqi608ro-0sXXLJlmg4vweVIW4BbEaZuALlhyJvshlN8gmvKd7TF1iFZd2jdJOsWrXtFR1xXrkeXFaiApqC5v_SAHjm05LvAPnhZGzyTVUOXupC9cmiNvaAjemclSYZO6G-Hdsts6ZytSdo8pQ16CgaqiA5bdJgcNypgQNlxctdh-vBudN32mgNA0_hbK0uBBPTOhK10eo-PMcBB4i34QLwNDZMz6CuuW5PitL6nPUyqZDcog_cHvcxRpBw1PfqM6xSuZZQ4yQRIaujxbIYyw0jBuMi8S4UJ5I4UqqPLp9UOY7U5n5howhqBAB-MDwk9-Rrxb5QKVQ9V9pwsSEkDSVLEO8n9ihDIZUF3KVBCbc2BRqyXdoOH5JllY1Q5Oxy1lLQjhyUBGIZEq5aFL06kZGY4SknpiFlXSIpgmw3kTwkouTCMBV3yj643Mwas8y9ovwWYYMw5GbAL_s3Zv8Y_s8q_4G3Gls_YorWZZ8S_EOsl_xLaEgGtnADzqswWOycEhLMEdKxbmKUNAgqmhIAFtpCAIawQEMR7yilKa4PXIt9AWOTuL2sLwiKEL6IdpNR2ziKdWGQTBksWGXZSs9iGkkVDzfyXs6iQmoJFIM9zuFDKRW3NhEWccvKYj5k9MxaZBYtglUWQ2w8kGuXjhEZ17SZQyZmcSTVkqYZNqRaCIVBcAopBoMAZoNhCqWFVqesB3naANySkQLy_jOZs94PtJnyuDXourUVf6V8WgTqeBW3U7suEII8BYSYEdiEEMfzbowfZdKtRR-vORu3hnAiL4E9FZFt8pcttRt24UQBqfjrXme2htYocQGNVk8YDP4BOVN0kroaefhvVdBWrC3vk-QFjK2WVUTbXq-6pIMh8di6oBOSh8dkuhUkMD9InIzE8Rqcaz1pmIGtZY_xKKKQuLGkSCvGnnshODqVOoZAlYhGIe2g9ZpEJ4ji36obHHZc8NklkLFMT8NFD2YTsTuYyn9tCQi1dTTqgeFSl0YdqwzWyib-OrY2AQYXlkBEbeWbCOjYupgtCWkWiN7XmxQogT5KYPtOh0hqGXQXS2fDFpoBBnMCAFSrBAAoYuIlk01FyRx4DwcB_Pgym84_tgmQr1cBlGDTNCAOdYQDaLLp3Telivc9TFCkV5DFUscjKWCozQFY5PRt5Cmm2SZpZVT3Z9bXk0E9zGHqZBxL-xknbD21vpBIyFL1N9KZxQpAzZ35GDjvMwDmfQD_Om3WRQExT3Kr7OfqXdR85k-pe0h8Wda_X6s5j4cPrDrqul_wHjCYV3ulUeKdpfZgmC24AOD97gTCPeYHwxejzmBcIQx0jzEafJvXwkEYfzyVlfG68QExHn-EFAqMaZenrvEEARNjS4SkPljo8x1R6YWAdNhMdLiIOMb1cOjNOM9JIky95FDQZWIVKm1Glrbw9LwdWnsvzJJY4N4q0YWfJFQPuczuQe3AHGiM39DVqEfk4RuCenfQos-hREr0ePx1sBZ9njUWLMrlFgXFWBeky2HCwKzFaaSPE1RljkZa4OmM0pTCSIshw5tY_yCw66vqAkdp1F7IwehLGYcAAwx-iSp_dls9wZi4idspcFDdAXJqzDAP-9EJRiA20VovRQCWyK6GatVDxqdbp__MLK1hozo3BYGUkl1hZoAqthtF3ETQOj56VVd743KLT0STUGnZQwGldo6KdzxA2uoe8F-fj1telr_1ePP26hFH5s5-X9Kw5gBqmVc590RzctCdsvBcvm4OD5j8dksw5MXjolOS8ExyybOah0MlHR5qPH4VDWMWhwwl_jsPVr_xP4al_2tDW3ctD1_5cbOpvfV7-ZbaMP79_-gfivKBO" width="100%" align="top" alt="Message: minjamin-ahmmed.vercel.app/contact"></a><a href="https://www.linkedin.com/in/minjamin-ahmmed-sheefat/"><img src="https://kroki.io/vega/svg/eNrFWNtu20YQ_ZUF-yoWO3vjrt_ShyAB6qegd_RBiGlbCCtHtpomDvLvPTO7pCiRYmq0aRzApPc2Zy7n7DAfq782V_vb6oK01qvqtt3c3O6rixhX1dv11dVme1NdYPyP9f2bh-rit4_V_sPbtrrAJDatqnb7-u4Kf3_E27695xeZwfPduvuTV15qpV_w6T_G-EL_Wn1aVdebrhsv-UYbbXWoPuFnNZjYt-_38ybejzb7gAM_jAcsBmTvyML3m-2b9urldtZ6fJbSd1qm7rb7V5vHdjRNqYz_VEIzzDitMbXuNjfb8XFde73vzxqPv2pv7lr1w8vVi7Z71-43r9erZ_ebdbd6WG8f6of2fnN9EoAnxNgFpxrX6dp3QelOK_8oY6QjBk0qoyZhOKUyTG6HuZrq_ml3-GXwDy8yXhNGlK6tKi9GGX4hecF5CpY6Wadrp0wddzhFOZxosaSpzc7yEmw3ipRVdofN2MZPHoFl_NbKAhwFgGviAbMXzLGjjJ0eL70hFbIzNeG81NVYhPEw-BSBBLZrn31xgAAkgwvUuwD_lOt4KW9QvIHnrECHFbjkAKwBVIwCbMMY2JZ1U4gFnqdjGMQwOKC-h-GUvGCMA2eKdV7HQxw4BuZhvQ8c23YIVA5Y4EAhiz6aScJ5bCbhgcJRwhnFUsLN2YSXsHkOW844IePYDcBOHAijjFvO7yjjejbjPoVz4QwGxxgSJ7Flx9XGhhkMsGLcmuKn9TueQ1BzdL0y2G_1JEbBc4zSDpgxzu5aqRKXI1G4wMeLGY6MVAr8YvOuJCYwnJyojpcfZzscsi3x5JNQazyMg3FIEHpE_J1rLGfZK98HR4JGOUhRihxuNIiCnOdqXipV24ijHrHWbkDIyKwY48zZ4alzSjsGnAMAN7K3apr40UtGZYZnTik_gZUJ2JCeIaCZENCcJeAcBQBPxQkBQ-PPVkwySzpgFwlIZwhoZgnYGNsXl--Li8dOkDEBG99MCVjKrTDQ5hcSYo3DJdqUGUiLDDynuacM1OLJUFxgYGPDqWz08WygqwnrQDbKM-7xMmrKFELt1kHwigczFNKFQnRCIbk3UHtFaQ8UGvLlJxSyXC3-MxRy4EXxbqwzZynE8AJTKGpzRCE6oVCmzgmFzJhCQ8LchELU3z1UONQ_jzgUnfsnFzN9lYs5DqVth9KmcjNTxHxavPro_A28REFfbmDLCAcBiD4sNQmxcU8TgaUeYCwCdiICyX7JvuPY66TdktfJnEvA4LU_EZDl3iOc9zr4LABAUUc5XfIs9mCtZgAwVqfSG_ih6LKim3LdhR3rEym0caIugsjLAYd7VFRG2T5fzY4TAuYLuKBKIQ-3nu2Km8zwMLokk3cqedEyQ72WpeQPWtb0rrC6iKRlV5g_zZHs9K40R65wwyPwYD32IhMy8AxBeh1XEGdxyfLIaQiHtGWyu9yU-ZqOekdezTrAvZB0DGw3SI5s4a9ja_jmGioGEis-ozj6jinxCqj6RN9Jez3OL2y5HJSOoVCpCa6I3OYdmg6TFZLxZ6Ey-XqgrAJYVnojuemKmGV5HQuAPaJfGPWSnHPhbJALo0RpkER73HMdxDaLGxXQfGeQ1M5Y_LLowXouG1snZTkaceF7Sc-qsvnM3f0UWTaLskw6xEVdJiI3U-GzZKUFsjoERerqi5M1Su2CJlO2wpfm_1EeKVc20vwHykOEDmvGmeGj1erT_qL0HUaUue9D5NtHyeXeudxzdhzxk4smd3aWxIRTsfA7Hgwnd_INZJ7yDeRHDdz5byB_uHXOfQPhQJVKyYd_-w0Er_wgrl_nI4iMlSYpnybHjiI8UTyRdC690H-s-9K59Z26KWJrim6JDbJ9So0uKZ39X63n9Nw_Tzz18HrdtT-PJvW3vh_-5WQYP79_-huHO4kc" width="100%" align="top" alt="LinkedIn: in/minjamin-ahmmed-sheefat"></a><a href="https://x.com/sheefat_58"><img src="https://kroki.io/vega/svg/eNqVVk1zGzcM_Suc7VXs8Ht3dUsPHvfgQybTNm2mB429tjVl7aytpok8_u99AMhdWtUlupACscAD8ADypft3f3O477bWGLPp7qf93f2h2w7Dpvu8u7nZP9x1W8j_3j399dxtP710h2-fp26LQ3y06aaH68cb_H_B7jA90YZPsH7Z5X9I88ooc0nWf-3De1rVMKhxSFgubXjPf43qwx_d66a73efcfvyDccab1L3it1mcH6avh_POvzYfxwSD31qBh4C_bTx8POt2eDeOPxk-enw4fNgfp-bYjkX-W8nWchKMwdEu7-8eWnN5uj1UW638w3T3OKlfft5cTvnLdNhf7zbvnva7vHnePTzr5-lpf3sS-XekPQxRWRtmHZXRo3az9trqpANtvA46zdphcXqYDZScHmerg6IDKKgeml47rG5OqNCo3ByUVb0Ks1NeBZVmq0iC71WE5gCDMNNDERsD25ZcWPKXIZi1xbFXno7JFY499GKjN_NidQQmr2i1UAbcGQqKNGGIvGK1QOEyxDZDOcNUNsoaoOEzoLO04y9gExYhQTS04oOZEeqefFM-Im0c0JRUMawAzV6AQiLQKYZIwUBL9XCHMyRDkhKxOkWaBCKpCtggEP4CmQjVnF0ycUS9ghpH0QYEy2AJJGEJlBdbMqo4NTMroAJNvATBHa-ig0Uz1tJ7iodKnXKCAVELjI8SibxxYlePlB4nHilvvIkrg9ybarEWV8uVagX8p2qRMzKeSrVCwYj0ZE1CwwkPYo5jIzqEmhZoIjauIq-u2ImFiQmrsEBqLbmAdxSDaKZH5ZGMBB0zgCJoBiPEZM9W8BME30Bo0msYgrCGMVBxgD0wmYKi1oEVuFxbhbO50LOSUAIXgJboSExNABcqOD_myAR2Nlth8oBzDEeuJPFwkBIQReP_e5dZiQMCQpqBpqoiQERHoiflbMya3XAbRDbAGeCqkpNEHPfMcaI2iIy-pppJtim_lqtLTZ2k1dE7lHJOCPOvx4SPcBKyMxxLOF4lZ9ZQenZ3LhTbhBKaUIYSSvjOUKhdXQnFNaG0rKdQ4vlQkjVLKHYJZa2aaabJOl0sNzC7LrmitqNBYcqYAos8TcSTZiZeeAyD5Hs1eHZrh8VtKmSgLkkyNHl0CY2t8FrV1ZU2pGlSCyfsNLOX9sykziOGepetcJ-7tg3B78zi9XZoGWZLWWLpQd9SfKg16kFqKwkmVWZYzwlOI4IKJ9Ra59_JVKpmCJ-RMRpU27V1A95puyZ2nSTSkK7W43jVm56qWWeyOX8p1THHrol0qfZrLIPBl0Hs6iAuwwou0rCUc22I3ox0QbPUp0WazFpkBiEdH6Ta2Gam7TJWJBon0XCB36ZxIUS9Rtwa0jLwQs2UoxsVDjK2tlIeZGUWwj1ftymTmZVcvNpl4sisl1eCtB4xhp4b2MQ31e9HfzIU5OYN9R2QeNDSWoYCZVy0wkr8-logLbl_2nEs7S73j2BKBVO5xZnhlhlNs1Ku8FVrQR4EeVqR-2WOOO64yI8K9_YtoXhE1zst8oPBsReihxVbQ1yufsfvpFD68vR6jG-vfg6svDnc8exj9sJexIuRjp6vd3n62ByaH2MV_34ixu_P1_8AgK_LCw==" width="100%" align="top" alt="X: @sheefat_58"></a>
+</p>
+
+<p align="center">
+  <a href="https://minjamin-ahmmed.vercel.app"><img src="https://kroki.io/vega/svg/eNrNlE2PmzAQhv_KyL2yCH8Bzq0lG7WHXrqt9lDtwQIncZcAMk6aNMp_78CmLEmp1E-pCIHnHQ_2PK_MkXy2hV-TGY2iKCBrY1drj1GMQaOLwlYrMsPxRrvHlsw-Hok_NIbMiDO5JwExVV4XGB9x5I3rBvvusdPlFuUolKeAHL5TzosOqlLq9Lz6IFPZyXntKuPe6cJu23FSYG5py3KkkRcRi3gUE0y13tWP5iJJY8b5gpzwCoZOGo1bmeykz4zq38pUgRKZVBJSAVJxSGKQqYQkyiSXOASRcpAxCIxEnHGMWAycJ8AiYIoCoxnuAZgEinUyAsoVJDTDLydYzUExoBRv2fVwwfKKJGNTTR7JyiEp7AE3XNrKaIfN7Wnv4uHptWdIDyPWR62vmydr6-WyNb4X87qsXYdM8Uwu5qTjNaRDKUczmIz57auLGXSU_mbIw2nY7v2V-yx8biXTzRi5q7dV8fuGCUQpZcZjCRxtQOocbUDWHG0QGAn0BW1A5gmHWP0fzOlc3M7TPyFKQ_4rRL3Z_8RhVkJc4UhSFPri0QLv17p6hEO9hWXtYGdb67u_yNRhXdCFXPTQl3Xl7-yXMVUWn_X7699CHHW-6NKuqovO-mnnonHizqxqAx_eBK9NuTPe5jp46awug1ZX7U1rnF3-JSCURhNENrb6pPFxo9ebjSnCnXG5KUPdNJNUhiM3RYWmP6Ii_hGVh9NX-oDgxw==" width="100%" alt="Thank you for visiting. See more at minjamin-ahmmed.vercel.app"></a>
+</p>
